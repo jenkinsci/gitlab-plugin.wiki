@@ -1,4 +1,3 @@
-# Migration Guides
 ## Upgrade to version 1.4
 Version 1.4 contains some changes that may require you to adapt your Pipeline jobs. FreeStyle and similar jobs aren't affected as for those the migration happens automatically during the upgrade.
 If you had configured some of the following options for the `Build when a change is pushed to GitLab` trigger of your Pipeline jobs you have to do the following:
