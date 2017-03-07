@@ -21,7 +21,7 @@ addGitLabMRComment comment: currentBuild.result == 'SUCCESS' ? ':+1:' : ':-1:'
 This can now be done by the pipeline step `acceptGitLabMR`. To achieve the same behavior as before add this to your Pipeline job:
 ```groovy
 if currentBuild.result == 'SUCCESS' {
-    acceptGitLabMR
+    acceptGitLabMR()
 }
 ```
 **Note:** You have to ensure that `currentBuild.result` is set to the correct value depending on your build.
