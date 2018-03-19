@@ -131,3 +131,6 @@ All in all, I’ve been very happy with the use of the Jenkins GitLab plugin to 
 ~~The one issue that I have with it is that the Jenkins jobs are hooked too closely to the GitLab integration. For instance, I can’t just click the Build Now button on a Jenkins job using the integration, as it can’t find the origin/${gitLabSourceBranch} in the repo, since that variable is only set when a webhook request comes in. It would be nice if I could try to re-build a failed build (some of our projects are, sadly, too complex for deterministic testing behavior), but that isn’t in the cards. I’ve made separate jobs for running manual (or scheduled builds), but their status doesn’t show up back in GitLab.~~
 
 Edit 2018–01–19: Thanks to Chelsea Greger [for pointing out](https://medium.com/@csmgreger/hi-tom-fe6abef16cab) that the issue I mentioned in the above paragraph can be overcome by setting the job up as a parameterized job, with a parameter for “gitLabSourceBranch” (default to “master” if desired). This allows the job to be manually run.
+
+To make more ease to run the jenkins job manually you can use [Git Parameter Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Git+Parameter+Plugin) that will list all branch and assign to a parameter. Then use this same parameter in 'Branches to build' configuration.
+
